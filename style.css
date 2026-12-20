@@ -1,0 +1,102 @@
+
+body {
+    font-family: sans-serif;
+}
+
+
+ul{
+    background-color: yellow;
+    width: 180px;
+    border:3px solid purple;
+    color: purple;
+    font-size: 25px;
+}
+header{
+    background-image: linear-gradient(to right,yellow,purple);
+    padding: 35px 0px 35px 0px;
+    background-color: orange;
+}
+h1{
+    text-shadow: 0px 10px 5px  rgb(79, 82, 12);
+    text-align: center;
+    font-size: 70px;
+    color: rgb(239, 239, 0);
+}
+
+main img {
+    opacity: 0.5;
+}
+main img:hover{
+    margin: -15px;
+    opacity: 1;
+    transition: all 0.5s linear;
+    box-shadow: 0 0 10px 5px yellow;
+}
+footer{
+    background-color: yellow;
+    width: 100%;
+    padding: 25px;
+}
+
+.link-header{
+    text-decoration: none;
+    background-color: orange;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 15px;
+    color:black;
+}
+
+.link-header:hover{
+    background-image: linear linear-gradient(yellow,purple);
+    box-shadow: 0px 5px 5px 0 purple, 0 10px 5px 0 rgb(242, 242, 14);
+    transition: all 0.5s linear;
+}
+
+p{
+    font-size: 25px;
+    margin-left: 60px;
+}
+
+.text-big{
+    font-size: 28px;
+    margin-left: 60px;
+}
+
+.link-text{
+    color:#0000FF;
+    text-decoration: none;
+    border-bottom:2px solid #0000FF;
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 20px;
+    color:purple;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: orange;
+}
+nav a:hover{
+    background-image:linear-gradient(orange,purple);
+    box-shadow: 0 10px 5px 0 orange,0 20px 5px 0 mediumvioletred;
+    transition: all 0.5s linear;
+}
+
+ol{
+    font-size: 24px;
+    margin-left: 60px;
+}
+h2{
+    color: orange;
+    font-size: 64px;
+    margin-left: 60px;
+}
+li{
+    margin-bottom: 20px;
+}
+
+
+
+
